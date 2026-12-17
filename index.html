@@ -9,6 +9,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#f6f3ec,#101315);--card:light-dark(#fffdf8,#191d20);--ink:light-dark(#16181d,#eef0ec);--muted:light-dark(#555a62,#a9aeb4);--line:light-dark(#dcd6ca,#2c3236);--teal:light-dark(#0f5f5c,#0f4f4c);--accent:light-dark(#b5512a,#e8875c);--soft:light-dark(#e7f1ef,#16302e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;margin:0}
@@ -40,6 +41,17 @@ section{padding:56px 0}
 .shifts div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
 .shifts small{display:block;color:var(--muted);font-size:15px}
 .shifts strong{display:block;font-size:19px;margin-top:6px;line-height:1.3}
+.marla{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.marla .lede{color:var(--muted);max-width:720px;margin:10px 0 0}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin-top:24px}
+.mgrid div{border:1px solid var(--line);border-radius:16px;padding:20px;background:var(--bg)}
+.mgrid h3{font-size:20px;margin-bottom:8px}
+.mgrid p{margin:0}
+.mgrid .do{margin-top:10px;color:var(--accent);font-weight:600}
+.prac{margin-top:28px;background:var(--teal);color:#f4f1ea;border-radius:20px;padding:28px}
+.prac h3{font-size:24px;margin-bottom:10px}
+.prac ol{margin:0;padding-left:22px;font-size:17px}
+.prac li{margin:6px 0}
 .reality{background:#16181d;color:#f4f1ea}
 .reality h2{margin-bottom:24px}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
@@ -65,7 +77,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);f
 </style>
 </head>
 <body>
-<nav class="nav"><div class="wrap"><b>Jeremy · Midlife Purpose</b><a href="#shift">Shift</a><a href="#compare">Compare</a><a href="#reality">Reality check</a><a href="#action">Action</a><a class="ask" href="#ask">Ask</a></div></nav>
+<nav class="nav"><div class="wrap"><b>Jeremy · Midlife Purpose</b><a href="#shift">Shift</a><a href="#compare">Compare</a><a href="#session">Session</a><a href="#reality">Reality check</a><a href="#action">Action</a><a class="ask" href="#ask">Ask</a></div></nav>
 <header class="hero" id="shift"><div class="wrap">
 <div>
 <h1>From what's possible to what's meaningful</h1>
@@ -92,6 +104,25 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);f
 <h2>Five shifts</h2>
 <div class="shifts" id="shifts"></div>
 </div></section>
+<section class="marla" id="session"><div class="wrap">
+<h2>What the Dec 17 session added</h2>
+<p class="lede">From a 90-minute energy and Human Design session with Marla Norton. Her intuitive reads are her interpretation, not established fact. Take what's useful.</p>
+<div class="mgrid">
+<div><h3>You're on the tribal emotional wave</h3><p>The most intense of the emotional waves: it ratchets up, then drops. The drop can feel like clarity or like losing yourself. The feelings on the way up are the whole tribe's views passing through you, not your answer.</p><p class="do">Don't decide on the wave. Decide when it has run its course and you feel about 80% right.</p></div>
+<div><h3>The pressure you feel isn't all yours</h3><p>Your undefined root picks up outside stress and amplifies it so you don't miss it, which creates an urge to get rid of discomfort fast.</p><p class="do">When pressure spikes, ask "whose is this?" before you act to make it stop.</p></div>
+<div><h3>Discomfort is the training ground</h3><p>Your range is being widened in both directions: more highs only come with tolerating more lows. Avoiding discomfort keeps you out of the place where your satisfaction lives. As an Enneagram 7, your growth move is toward 5: joy in depth and the present, not in hyping things up.</p><p class="do">Stay in the uncomfortable thing longer than feels natural.</p></div>
+<div><h3>Left angle means collective, not solo</h3><p>Your purpose needs other people. Your pull is real interdependence without losing your own independence. There are few models for it, so you build the playbook mid-flight.</p><p class="do">Judge work by what it does for the group, not only what it returns to you.</p></div>
+<div><h3>Shores: you're the bridge</h3><p>Your best environment is half in two worlds. That's why you're surrounded by people playing the money game while you stand with one foot in a very different one. The job is to understand both and connect them.</p><p class="do">Stop treating the split as a problem to fix. It's the role.</p></div>
+<div><h3>Speak, but let it cook</h3><p>Your undefined throat says you're here to speak, with timing and discernment as the skill. Your open head and Ajna make you an open, out-of-the-box thinker; struggling with standardized tests fits the pattern and says nothing about how smart you are.</p><p class="do">Let an idea settle before you say it. It lands better.</p></div>
+</div>
+<div class="prac"><h3>Practices from the session</h3><ol>
+<li>Big decisions: wait out the wave and go when it feels about 80% right, not 100%.</li>
+<li>When the pressure hits, step back and watch it: "some people could feel this, some could feel that." Your answer comes after.</li>
+<li>Abundance follows alignment. Play your game, not someone else's return-on-investment game.</li>
+<li>In nature, when your heart pounds, close your eyes and invite that love energy to spread through the rest of your body.</li>
+<li>Sleep: good sleep hygiene, expect to sleep well, and check again once any alcohol has cleared (about four days).</li>
+</ol></div>
+</div></section>
 <section class="reality" id="reality"><div class="wrap">
 <h2>You're still living the early column</h2>
 <div class="stats">
@@ -103,12 +134,13 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);f
 <div><h3>Model vs. reading</h3><p>Portfolio partner work runs on you being in the room. That's the "indispensable" pattern. Price the list you're accountable for, and put a system behind it.</p></div>
 <div><h3>Billion vs. math</h3><p>Five clients at $7.5K–$20K a month is about $0.45M–$1.2M a year. Only equity in exits gets near $1B. Which one or two stakes could?</p></div>
 <div><h3>Authority vs. speed</h3><p>Your chart says wait for emotional clarity. Your record says yes in the same conversation.</p></div>
+<div><h3>Billion vs. alignment</h3><p>Marla's read is that you're not here to win the return-on-investment game, and that money follows alignment. A $1B-in-24-months goal is that game in its purest form. Decide which one you're actually playing.</p></div>
 </div>
 <small>Counts come from short descriptions of your saved notes as of Dec 17, 2026, not a full audit.</small>
 </div></section>
 <section id="action"><div class="wrap act">
 <div class="filter"><h2 style="font-size:30px">The yes filter</h2>
-<p>Before any new commitment, sleep on it at least one night. Then ask:</p>
+<p>Before any new commitment, let the emotional wave run its course and wait until it feels about 80% right. Then ask:</p>
 <ol><li>Does it serve one of my 3 KEEPs?</li><li>Does it pay cash or real equity this year?</li><li>Can it run without me after 90 days?</li></ol>
 <p>Two "no" answers means it's a no.</p></div>
 <div class="one"><h2 style="font-size:30px">Keep / Park / Kill</h2>
