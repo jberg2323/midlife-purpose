@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jeremy midlife purpose</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f3ec,#101315);--card:light-dark(#fffdf8,#191d20);--ink:light-dark(#16181d,#eef0ec);--muted:light-dark(#555a62,#a9aeb4);--line:light-dark(#dcd6ca,#2c3236);--teal:light-dark(#0f5f5c,#0f4f4c);--accent:light-dark(#b5512a,#e8875c);--soft:light-dark(#e7f1ef,#16302e)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(28px,4vw,40px)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;gap:6px;align-items:center;overflow-x:auto;padding-block:10px}
+.nav b{font-family:"Space Grotesk";margin-right:auto;white-space:nowrap}
+.nav a{color:var(--ink);text-decoration:none;padding:8px 12px;border-radius:999px;white-space:nowrap;font-size:15px}
+.nav a:hover{background:var(--soft)}
+.nav a.ask{background:var(--accent);color:#fff;font-weight:600}
+.hero{background:var(--teal);color:#f4f1ea;padding:56px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(44px,7vw,80px)}
+.hero p{font-size:19px;max-width:560px;color:#dcefec}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+.chips span{border:1.5px solid #9fd0ca;border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600}
+.hero svg{width:100%;height:auto}
+@media(max-width:800px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.cmp{display:flex;flex-direction:column;gap:2px;margin-top:24px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--line)}
+.row{display:grid;grid-template-columns:170px minmax(0,1fr) minmax(0,1fr);gap:16px;background:var(--card);padding:14px 18px}
+.row.h{font-size:14px;font-weight:700;background:var(--soft)}
+.row b{font-weight:600}.row .e{color:var(--muted)}.row .a{font-weight:500}
+@media(max-width:640px){.row{grid-template-columns:minmax(0,1fr)}.row.h{display:none}.row .e::before{content:"Early: ";font-weight:600}.row .a::before{content:"Now: ";font-weight:600;color:var(--accent)}}
+.shifts{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:24px}
+.shifts div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.shifts small{display:block;color:var(--muted);font-size:15px}
+.shifts strong{display:block;font-size:19px;margin-top:6px;line-height:1.3}
+.reality{background:#16181d;color:#f4f1ea}
+.reality h2{margin-bottom:24px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.stats div{border:1px solid #3a3e47;border-radius:16px;padding:22px}
+.stats b{display:block;font-family:"Space Grotesk";font-size:60px;line-height:1;color:#f2b48f}
+.stats span{color:#c9ccd3}
+.tens{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;margin-top:32px}
+.tens h3{font-size:20px;margin-bottom:6px}.tens p{margin:0;color:#c9ccd3}
+.reality small{display:block;margin-top:24px;color:#9ba0a8;font-size:14px}
+.act{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.act>div{border-radius:20px;padding:32px}
+.filter{background:var(--card);border:1px solid var(--line)}
+.filter ol{font-size:18px;padding-left:22px}
+.filter p:last-child{color:var(--accent);font-weight:600;margin:0}
+.one{background:var(--accent);color:#fff}
+.one .due{border-top:1px solid #ffffff55;margin-top:18px;padding-top:14px}
+.one .due b{display:block;font-family:"Space Grotesk";font-size:28px}
+@media(max-width:760px){.act{grid-template-columns:minmax(0,1fr)}}
+.askband{background:var(--soft);border-top:1px solid var(--line)}
+.askband p{color:var(--muted);max-width:680px}
+.btn{display:inline-block;min-height:44px;padding:12px 22px;border-radius:14px;background:var(--accent);color:#fff;font-weight:700;text-decoration:none}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="wrap"><b>Jeremy · Midlife Purpose</b><a href="#shift">Shift</a><a href="#compare">Compare</a><a href="#reality">Reality check</a><a href="#action">Action</a><a class="ask" href="#ask">Ask</a></div></nav>
+<header class="hero" id="shift"><div class="wrap">
+<div>
+<h1>From what's possible to what's meaningful</h1>
+<div class="chips"><span>Generator</span><span>Emotional authority</span><span>6/2 Profile</span><span>Left Angle Cross of Refinement</span><span>Not-self: frustration</span></div>
+<p>Your core purpose: see what could be better in the people, organizations and communities around you, and use your intelligence, intuition and practical skill to improve it.</p>
+</div>
+<svg viewBox="0 0 520 360" role="img" aria-label="Arc from gate 61, Inner Truth, to gate 62, Details, around midlife">
+<path d="M70 280 C 150 40, 370 40, 450 280" fill="none" stroke="#f2b48f" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 14"></path>
+<circle cx="70" cy="280" r="54" fill="#0a4240" stroke="#9fd0ca" stroke-width="3"></circle>
+<circle cx="450" cy="280" r="54" fill="#f2b48f"></circle>
+<text x="70" y="290" text-anchor="middle" font-family="Space Grotesk" font-size="34" font-weight="700" fill="#f4f1ea">61</text>
+<text x="450" y="290" text-anchor="middle" font-family="Space Grotesk" font-size="34" font-weight="700" fill="#16181d">62</text>
+<text x="70" y="358" text-anchor="middle" font-size="17" fill="#dcefec">Inner Truth</text>
+<text x="450" y="358" text-anchor="middle" font-size="17" fill="#dcefec">Details</text>
+<text x="260" y="88" text-anchor="middle" font-size="16" fill="#dcefec">midlife ≈ 2022–2026</text>
+<path d="M432 214 l18 18 l14 -24" fill="none" stroke="#f2b48f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div></header>
+<section id="compare"><div class="wrap">
+<h2>Early life vs. after midlife</h2>
+<div class="cmp" id="cmp"><div class="row h"><span>Dimension</span><span>Early life</span><span>After midlife</span></div></div>
+</div></section>
+<section style="padding-top:0"><div class="wrap">
+<h2>Five shifts</h2>
+<div class="shifts" id="shifts"></div>
+</div></section>
+<section class="reality" id="reality"><div class="wrap">
+<h2>You're still living the early column</h2>
+<div class="stats">
+<div><b>~15</b><span>new venture and product ideas since October</span></div>
+<div><b>12+</b><span>people you're actively helping on the side</span></div>
+<div><b>0</b><span>of those ideas with signed revenue, as far as I know</span></div>
+</div>
+<div class="tens">
+<div><h3>Model vs. reading</h3><p>Portfolio partner work runs on you being in the room. That's the "indispensable" pattern. Price the list you're accountable for, and put a system behind it.</p></div>
+<div><h3>Billion vs. math</h3><p>Five clients at $7.5K–$20K a month is about $0.45M–$1.2M a year. Only equity in exits gets near $1B. Which one or two stakes could?</p></div>
+<div><h3>Authority vs. speed</h3><p>Your chart says wait for emotional clarity. Your record says yes in the same conversation.</p></div>
+</div>
+<small>Counts come from short descriptions of your saved notes as of Dec 17, 2026, not a full audit.</small>
+</div></section>
+<section id="action"><div class="wrap act">
+<div class="filter"><h2 style="font-size:30px">The yes filter</h2>
+<p>Before any new commitment, sleep on it at least one night. Then ask:</p>
+<ol><li>Does it serve one of my 3 KEEPs?</li><li>Does it pay cash or real equity this year?</li><li>Can it run without me after 90 days?</li></ol>
+<p>Two "no" answers means it's a no.</p></div>
+<div class="one"><h2 style="font-size:30px">Keep / Park / Kill</h2>
+<p style="font-size:18px">List every open idea and every person you're helping. At most 3 KEEPs, and at least one brings in cash in Q1. Everything else is PARKED until April, or KILLED.</p>
+<div class="due">Due<b>Sun, Dec 20 · 8:00 PM</b>Report back: the marked list and the hours each KEEP got over the last 14 days.</div></div>
+</div></section>
+<section class="askband" id="ask"><div class="wrap">
+<h2>Ask about your reading</h2>
+<p>The question box runs inside Claude. Open the Claude version of this page to ask questions about the reading.</p>
+<p><a class="btn" href="https://claude.ai/artifact/BWfBLjHVJb1S5m2JALNeFq">Open the Ask version in Claude</a></p>
+</div></section>
+<footer><div class="wrap">Human Design is an interpretive system, not a validated science. Use this page as a mirror and check it against your calendar. By HD's own rules, the 6/2 "role model" phase starts around age 50. Midlife dates are approximate.</div></footer>
+<script>
+{
+const rows=[["Orientation","Explore how the world works","Turn knowledge into real improvements"],["Purpose","Learn by experimenting","Refine selectively, build what lasts"],["Strategy","Answer anything that challenges you","Respond selectively; not every need is yours"],["Identity","Prove yourself through achievement","Live your values; no need to prove"],["Energy","Build, solve, accumulate, carry it all","Fewer, more meaningful commitments"],["Emotions","Over-provide, then resent it","Set boundaries; say what you need clearly"],["Contribution","Make it happen yourself; become indispensable","Build systems that run without you"],["Decisions","Commit fast on a good-looking chance","Wait for emotional clarity first"],["Role","Problem solver, provider","Discerning leader and mentor"],["Pitfall","Overcommitting, owning others' problems","Getting too critical or withdrawn"],["Failure feels like","Missing a goal, losing independence","Wasted energy, success without fulfillment"],["Fulfillment","Results, expertise, freedom","Meaningful work, reciprocity, lasting value"]];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById("cmp").insertAdjacentHTML("beforeend",rows.map(r=>`<div class="row"><b>${esc(r[0])}</b><span class="e">${esc(r[1])}</span><span class="a">${esc(r[2])}</span></div>`).join(""));
+const shifts=[["Understanding","Making it useful"],["Seeing every need","Knowing what actually helps"],["Collecting experience","Living the lessons"],["Building power","Pointing it on purpose"],["Being indispensable","Value that lasts without you"]];
+document.getElementById("shifts").innerHTML=shifts.map(s=>`<div><small>${esc(s[0])}</small><strong>→ ${esc(s[1])}</strong></div>`).join("");
+}
+</script>
+</body>
+</html>
