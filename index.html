@@ -162,5 +162,54 @@ const shifts=[["Understanding","Making it useful"],["Seeing every need","Knowing
 document.getElementById("shifts").innerHTML=shifts.map(s=>`<div><small>${esc(s[0])}</small><strong>→ ${esc(s[1])}</strong></div>`).join("");
 }
 </script>
+<style>
+/* Mobile tuning: closed fold (~360px) and open fold (~700px) */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.mgrid{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.tens{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.shifts{grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.stats{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.nav a{min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:760px){
+ section{padding:36px 0}
+ .wrap{padding:0 16px}
+ h2{font-size:28px}
+ .hero{padding:32px 0 36px}
+ .hero .wrap{gap:20px}
+ .hero h1{font-size:clamp(34px,10vw,52px)}
+ .hero p{font-size:17px}
+ .hero svg{max-height:220px}
+ .chips span{font-size:13px;padding:5px 10px}
+ .row{padding:12px 14px;gap:4px}
+ .shifts{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .shifts div{padding:14px}
+ .shifts strong{font-size:16px}
+ .mgrid{gap:10px}
+ .mgrid div{padding:16px}
+ .mgrid h3{font-size:18px}
+ .prac{padding:20px}
+ .prac ol{font-size:16px}
+ .stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+ .stats div{padding:12px}
+ .stats b{font-size:36px}
+ .stats span{font-size:13px;line-height:1.35;display:block;margin-top:4px}
+ .tens{gap:18px;margin-top:24px}
+ .act>div{padding:22px}
+ .filter ol{font-size:16px}
+ .one .due b{font-size:24px}
+}
+@media(max-width:600px){
+ .nav b{display:none}
+ .nav .wrap{gap:2px;padding-block:4px}
+ .nav a{padding:8px 10px;font-size:14px}
+ .nav a.ask{margin-left:auto}
+}
+@media(max-width:380px){
+ .shifts{grid-template-columns:minmax(0,1fr)}
+ .stats{grid-template-columns:minmax(0,1fr)}
+ .stats div{display:flex;align-items:center;gap:12px}
+ .stats span{margin-top:0}
+}
+</style>
 </body>
 </html>
