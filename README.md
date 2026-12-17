@@ -1,2 +1,3 @@
 # midlife-purpose
-Jeremy midlife purpose reading
+
+Jeremy's midlife purpose reading. Static site, deployed on Vercel from main.
